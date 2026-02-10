@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GREED</title>
+
+  <style>
+    :root {
+      --bg: #0b0b0b;
+      --fg: #e6e6e6;
+      --muted: #8a8a8a;
+      --accent: #1f1f1f;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .app {
+      text-align: center;
+      width: 100%;
+      max-width: 420px;
+      padding: 24px;
+    }
+
+    h1 {
+      font-weight: 600;
+      letter-spacing: 2px;
+      margin-bottom: 32px;
+    }
+
+    button {
+      background: var(--accent);
+      color: var(--fg);
+      border: none;
+      padding: 20px 28px;
+      font-size: 16px;
+      letter-spacing: 1px;
+      cursor: pointer;
+      border-radius: 6px;
+    }
+
+    button:active {
+      transform: scale(0.98);
+    }
+
+    .stats {
+      margin-top: 32px;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    .footer {
+      margin-top: 40px;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .lang {
+      position: fixed;
+      top: 12px;
+      right: 12px;
+      font-size: 11px;
+      color: var(--muted);
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="lang" id="langToggle">PT</div>
+
+  <div class="app">
+    <h1>GREED</h1>
+
+    <button id="feedBtn">FEED GREED</button>
+
+    <div class="stats">
+      <div id="fedText">GREED FED: 0</div>
+      <div id="earnedText">GREED earned: 0.000</div>
+    </div>
+
+    <div class="footer">
+      <div>be greed</div>
+      <div style="margin-top:6px;">
+        Expe
